@@ -1,5 +1,6 @@
 package com.example.aula9;
 
+import androidx.annotation.NonNull;
 import androidx.room.ColumnInfo;
 import androidx.room.Entity;
 import androidx.room.PrimaryKey;
@@ -20,6 +21,12 @@ public class Contato {
         this.id = id;
         this.nome = nome;
         this.telefone = telefone;
+    }
+
+    @NonNull
+    @Override
+    public String toString() {
+        return nome + " - " + telefone;
     }
 
     // getters e setters
